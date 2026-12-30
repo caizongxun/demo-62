@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="chambers">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matter Readiness & Conflict Check — Marlowe & Kent LLP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Geist+Mono:wght@400;600&family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+(function(){
+  try {
+    var t = localStorage.getItem('marlowe_kent_theme');
+    if (t === 'chambers' || t === 'docket' || t === 'slate') {
+      document.documentElement.setAttribute('data-theme', t);
+    }
+  } catch (e) {}
+})();
+</script>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-standalone="false">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Marlowe &amp; Kent LLP Home">
+        <span class="brand-crest" aria-hidden="true">MK</span>
+        <span class="brand-text">
+          <span class="brand-name">Marlowe &amp; Kent LLP</span>
+          <span class="brand-sub">Boston · New York</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="index.html">Firm</a>
+        <a href="practices.html">Practices &amp; Scope</a>
+        <a href="intake.html" aria-current="page">Matter Intake</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="theme-switcher" role="group" aria-label="Color Theme">
+          <button type="button" class="theme-btn" data-theme-set="chambers" aria-pressed="true">Chambers</button>
+          <button type="button" class="theme-btn" data-theme-set="docket" aria-pressed="false">Docket</button>
+          <button type="button" class="theme-btn" data-theme-set="slate" aria-pressed="false">Slate</button>
+        </div>
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Open navigation menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobileDrawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div class="mobile-drawer-panel">
+      <div class="drawer-header">
+        <span class="brand-name">Marlowe &amp; Kent LLP</span>
+        <button type="button" id="drawerCloseBtn" class="drawer-close-btn" aria-label="Close navigation menu">Close</button>
+      </div>
+      <nav class="drawer-nav" aria-label="Mobile Links">
+        <a href="index.html">Firm</a>
+        <a href="practices.html">Practices &amp; Scope</a>
+        <a href="intake.html">Matter Intake</a>
+      </nav>
+      <div style="border-top:1px solid var(--border); padding-top:14px;">
+        <div style="font-family:var(--font-mono); font-size:11px; text-transform:uppercase; color:var(--fg-muted); margin-bottom:8px;">Theme Palette</div>
+        <div class="theme-switcher" role="group" aria-label="Mobile Color Theme">
+          <button type="button" class="theme-btn" data-theme-set="chambers" aria-pressed="true">Chambers</button>
+          <button type="button" class="theme-btn" data-theme-set="docket" aria-pressed="false">Docket</button>
+          <button type="button" class="theme-btn" data-theme-set="slate" aria-pressed="false">Slate</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <section class="page-banner">
+      <div class="container">
+        <div class="eyebrow">Preliminary Screening &amp; Document Readiness</div>
+        <h1 class="hero-title" style="font-size:clamp(30px, 4vw, 48px); margin-bottom:12px;">Matter Document Checklist &amp; Conflict Check</h1>
+        <p class="section-sub">Verify key records before your partner consultation and submit non-confidential party names for mandatory conflict screening.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="legal-disclaimer" role="note">
+          <span class="disclaimer-tag">Important Notice</span>
+          <span><strong>NO ATTORNEY-CLIENT RELATIONSHIP IS FORMED BY SUBMITTING THIS FORM — DO NOT INCLUDE PRIVILEGED OR CONFIDENTIAL SECRETS.</strong> Representation begins only upon completion of a conflict check and execution of a written engagement agreement.</span>
+        </div>
+
+        <div class="two-col-grid">
+          <div class="panel">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+              <strong id="docReadyCount">2 of 6 Matter Documents Ready</strong>
+              <span class="metric-label">Pre-Consultation Prep</span>
+            </div>
+            <div class="progress-track" aria-hidden="true">
+              <div id="docReadyBar" class="progress-fill" style="width:33%;"></div>
+            </div>
+
+            <div class="check-list">
+              <label class="check-row"><input type="checkbox" class="doc-check" checked><span>Executed contracts, term sheets, or amendments</span></label>
+              <label class="check-row"><input type="checkbox" class="doc-check" checked><span>Full legal names of all counterparties (for conflict check)</span></label>
+              <label class="check-row"><input type="checkbox" class="doc-check"><span>Chronological timeline of key dates &amp; deadlines</span></label>
+              <label class="check-row"><input type="checkbox" class="doc-check"><span>Relevant written notices, emails, or demand letters</span></label>
+              <label class="check-row"><input type="checkbox" class="doc-check"><span>Corporate charter, bylaws, or cap table (if corporate)</span></label>
+              <label class="check-row"><input type="checkbox" class="doc-check"><span>Prior court filings, agency letters, or insurance policies</span></label>
+            </div>
+
+            <div style="margin-top:20px; display:flex; flex-direction:column; gap:10px;">
+              <div class="metric-box">
+                <div class="metric-label">Selected Practice / Matter</div>
+                <div id="summaryMatter" class="metric-val">General Commercial Counsel</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-label">Document Readiness Status</div>
+                <div id="summaryDocs" class="metric-val">2 of 6 pre-consultation documents assembled</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <form id="intakeForm" novalidate>
+              <div class="form-row-2">
+                <div class="control-group">
+                  <label for="clientName" class="control-label">Full Name *</label>
+                  <input id="clientName" type="text" class="text-input" autocomplete="name" placeholder="Arthur Pendelton">
+                  <div id="errClientName" class="field-error" role="alert"></div>
+                </div>
+                <div class="control-group">
+                  <label for="clientEmail" class="control-label">Work Email *</label>
+                  <input id="clientEmail" type="email" class="text-input" autocomplete="email" placeholder="arthur@beaconindustrial.com">
+                  <div id="errClientEmail" class="field-error" role="alert"></div>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="control-group">
+                  <label for="counterpartyName" class="control-label">Counterparty Legal Name (Conflict Check) *</label>
+                  <input id="counterpartyName" type="text" class="text-input" placeholder="e.g., Meridian Logistics Corp.">
+                  <div id="errCounterparty" class="field-error" role="alert"></div>
+                </div>
+                <div class="control-group">
+                  <label for="intakeMatter" class="control-label">Matter Category</label>
+                  <input id="intakeMatter" type="text" class="text-input" placeholder="Commercial Dispute / Litigation">
+                </div>
+              </div>
+
+              <div class="control-group">
+                <label for="intakeNotes" class="control-label">High-Level Non-Confidential Summary &amp; Statutory Deadlines</label>
+                <textarea id="intakeNotes" class="textarea-input" placeholder="Briefly describe jurisdiction and any upcoming response deadlines without sharing privileged facts..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;">Submit Preliminary Conflict-Check Request</button>
+
+              <div id="intakeFeedback" class="form-feedback" role="status" aria-live="polite">
+                <div id="intakeFeedbackText"></div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Marlowe &amp; Kent LLP · Attorney Advertising · Prior results do not guarantee a similar outcome.</div>
+      <div class="footer-links"><a href="index.html">Firm</a><a href="practices.html">Practices &amp; Scope</a><a href="intake.html">Matter Intake</a></div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
